@@ -24,7 +24,6 @@ My personal repository for self-studying Machine Learning and Deep Learning with
 - [ ] Intro to statistical Learning python edition
 - [ ] Deep learning with pytorch d2l.ai
 - [ ] Other topics for AI (AI ethics, AI vision....)
-......
 
 ## 📂 Repository Structure
 * **[`1. Intro to Programming/`](./1.%20Intro%20to%20Programming/)** — Programming fundamentals and logic exercises *(Kaggle)*
@@ -33,7 +32,7 @@ My personal repository for self-studying Machine Learning and Deep Learning with
 * **[`3. Pandas/`](./3.%20Pandas/)** — DataFrames, filtering, and data manipulation practice *(Kaggle)*
 * **[`4. Data Visualization/`](./4.%20Data%20visualization/)** — Charts and exploratory plots with Matplotlib & Seaborn *(Kaggle)*
 * **[`5. Data Cleaning/`](./5.%20Data%20cleaning/)** — Handling missing values, scaling, and preprocessing *(Kaggle)*
-* `6. Intro to Machine Learning/` — Decision trees, model validation, and first ML models *(Kaggle)*
+* **[`6. Intro to Machine Learning/`](./6.%20Intro%20to%20Machine%20Learning/)** — Decision trees, model validation, and first ML models *(Kaggle)*
 * `7. Intermediate Machine Learning/` — Pipelines, cross-validation, XGBoost, and feature engineering *(Kaggle)*
 * `8. Deep Learning with PyTorch/` — Tensors, autograd, and neural network implementations
 

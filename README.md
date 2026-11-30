@@ -17,12 +17,13 @@ My personal repository for self-studying Machine Learning and Deep Learning with
 - [x] Pandas *(Kaggle)* (3)
 - [x] Data Visualization *(Kaggle)* (4)
 - [x] Data Cleaning *(Kaggle)* (5)
-- [ ] Intro to Machine Learning *(Kaggle)* (6)
+- [x] Intro to Machine Learning *(Kaggle)* (6)
 - [ ] Intermediate Machine Learning *(Kaggle)* (7)
 - [ ] MIT 18.02SC P1,P2,P3.A
 - [ ] MIT 18.06SC ALL
 - [ ] Intro to statistical Learning python edition
 - [ ] Deep learning with pytorch d2l.ai
+- [ ] Other topics for AI (AI ethics, AI vision....)
 ......
 
 ## 📂 Repository Structure

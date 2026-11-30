@@ -34,7 +34,6 @@ My personal repository for self-studying Machine Learning and Deep Learning with
 * **[`5. Data Cleaning/`](./5.%20Data%20cleaning/)** — Handling missing values, scaling, and preprocessing *(Kaggle)*
 * **[`6. Intro to Machine Learning/`](./6.%20Intro%20to%20Machine%20Learning/)** — Decision trees, model validation, and first ML models *(Kaggle)*
 * `7. Intermediate Machine Learning/` — Pipelines, cross-validation, XGBoost, and feature engineering *(Kaggle)*
-* `8. Deep Learning with PyTorch/` — Tensors, autograd, and neural network implementations
 
 ## Current Focus
 Machine Learning

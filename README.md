@@ -1,4 +1,4 @@
-# Machine & Deep Learning Basics
+# Machine & Deep Learning Basics On Kaggle
 
 My personal repository for self-studying Machine Learning and Deep Learning with Python—containing course exercises, notes, data experiments, and PyTorch implementations.
 
@@ -6,9 +6,7 @@ My personal repository for self-studying Machine Learning and Deep Learning with
 * **Languages:** Python (2)
 * **Data Manipulation:** NumPy (2.5), Pandas (3)
 * **Data Visualization:** Matplotlib (Seaborn?) (4)
-* **Machine Learning & Deep Learning:** Scikit-Learn (6,7), PyTorch (8)
-* **Math** Partial MVC (MIT 18.02SC), Whole Linear Algebra (MIT 18.06SC)
-* **Adittional Reading Materials** Intro to statistical learning, Dive into Deep Learning (d2l.ai)
+* **Machine Learning & Deep Learning:** Scikit-Learn (6,7)
 
 ## 📚 Learning Progress
 - [x] Intro to Programming *(Kaggle)* (1)
@@ -19,11 +17,6 @@ My personal repository for self-studying Machine Learning and Deep Learning with
 - [x] Data Cleaning *(Kaggle)* (5)
 - [x] Intro to Machine Learning *(Kaggle)* (6)
 - [ ] Intermediate Machine Learning *(Kaggle)* (7)
-- [ ] MIT 18.02SC P1,P2,P3.A
-- [ ] MIT 18.06SC ALL
-- [ ] Intro to statistical Learning python edition
-- [ ] Deep learning with pytorch d2l.ai
-- [ ] Other topics for AI (AI ethics, AI vision....)
 
 ## 📂 Repository Structure
 * **[`1. Intro to Programming/`](./1.%20Intro%20to%20Programming/)** — Programming fundamentals and logic exercises *(Kaggle)*
